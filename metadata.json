@@ -1,0 +1,7 @@
+{
+  "name": "Lisbon Tapas Restaurant Wrexham",
+  "description": "An authentic Portuguese and Spanish tapas experience in Wrexham, featuring online booking, exceptional food, and a warm family atmosphere.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
